@@ -1,4 +1,4 @@
-## Hello there 👋
+## Welcome to my page
 
 <!--
 **thuyn41/thuyn41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,9 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- 🔭 I’m currently working on reinforcing my understanding of Data Structures and exploring new coding languages.
-- 🌱 I’m currently learning Machine Learning.
-- 👯 I’m looking to collaborate on C/C++ projects.
-- 🤔 I’m looking for help with Machine Learning.
-- 📫 Reach me by sending a message to my Linkedin.
-- ⚡ Fun fact: I like videogames.
+Hello, I'm Tim Huynh. Since childhood, I was interested in the inner workings of videogames, so I decided to take up coding as I got older. With the introduction of AI in recent years, I wanted to explore its possible uses across multiple areas like videogames, chatbot, and optimization. I started learning absolute basics with Scratch during high school and am currently taking CS courses at UIC. This year, I'm working with Machine Learning among other courses, and looking forward to implement what I'm learning to projects outside of college. I am also looking forward to more coding opportunities whether it be hackathons, projects, or internships. To the person reading this, feel free to explore my projects and/or contact me on the Linkedin (link in bio).
+
