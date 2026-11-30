@@ -18,3 +18,4 @@ Hello, I'm Tim Huynh. Since childhood, I was interested in the inner workings of
 
 Table of Contents:
 * [url-keyword-search-function](https://github.com/thuyn41/URL-Keyword-Search-Function/edit/main/README.md)
+* [personalized-greeter](https://github.com/thuyn41/Personalized-Greeter/edit/main/README.md)
