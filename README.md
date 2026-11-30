@@ -15,3 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 Hello, I'm Tim Huynh. Since childhood, I was interested in the inner workings of videogames, so I decided to take up coding as I got older. With the introduction of AI in recent years, I wanted to explore its possible uses across multiple areas like videogames, chatbot, and optimization. I started learning absolute basics with Scratch during high school and am currently taking CS courses at UIC. Since the beginning, I've learned how to code in Python, C, C++, and have learned concepts like Data Structures. This year, I'm working with Machine Learning among other courses, and looking forward to implement what I'm learning to projects outside of college. I am also looking forward to more coding opportunities whether it be hackathons, projects, or internships. To the person reading this, feel free to explore my projects and/or contact me on the Linkedin (link in bio).
+
+Table of Contents:
+* [URL Keyword Search Function](#url-keyword-search-function)
